@@ -1,2 +1,5 @@
-# Steam-Players-Comparison
- This project analyzes the Steam Country Dataset, comparing player numbers and XP by country. After cleaning and refining the data, three regression models (Linear, L1, L2) predict XP based on playtime. Key steps include removing unnecessary data, identifying the main ranking factor (Points), and normalizing data. Regression results show high linearity and accuracy (R² ≈ 0.99).
+# Steam Players Comparison
+
+How closely does time spent playing relate to experience points (XP)? This project uses the Steam Country Dataset to compare player counts and XP across countries.
+
+I cleaned the data, put values on a common scale and examined how points affect country rankings. I then compared three ways to predict XP from playtime (linear, L1 and L2 regression). The models showed a close fit to the data (R² ≈ 0.99).
